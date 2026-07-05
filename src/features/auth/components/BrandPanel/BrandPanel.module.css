@@ -1,0 +1,30 @@
+.brandPanel {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-image: url("../../../../shared/assets/sellby-background.png");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.iconImage {
+  /* Keep the image responsive, using up to 50% of the viewport 
+  width but never exceeding 700px */
+  width: min(50vw, 700px);
+  height: auto;
+  object-fit: cover;
+  margin-bottom: 0;
+}
+.appBranding {
+  font-size: 1.5rem;
+  color: rgb(12, 12, 12);
+}
+.troubleShooting {
+  font-size: 1rem;
+  position: absolute;
+  bottom: 3rem;
+  left: 3rem;
+  color: rgb(120, 123, 124);
+}

@@ -1,0 +1,19 @@
+/* Centers the form contents vertically and horizontally */
+.auth-form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Centers the entire form block within its parent container */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.termsAndConditions {
+  font-size: 1rem;
+  color: rgb(120, 123, 124);
+}
